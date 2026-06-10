@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/cineplus_background"
+    android:padding="16dp"
+    android:layout_marginTop="40dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtTituloCartelera"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cartelera CinePlus"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/cineplus_primary"
+        android:gravity="center"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/btnNuevaPelicula"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nueva Película"
+        android:textAllCaps="false"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Películas disponibles hoy"
+        android:textSize="16sp"
+        android:textColor="#666666"
+        android:gravity="center"
+        android:layout_marginBottom="12dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerPeliculas"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>
